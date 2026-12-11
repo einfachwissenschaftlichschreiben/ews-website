@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://einfach-wissenschaftlich-schreiben.com/sitemap.xml

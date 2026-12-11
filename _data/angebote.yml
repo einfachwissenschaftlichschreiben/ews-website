@@ -1,0 +1,52 @@
+# Angebote für die Box am Ende eines Artikels.
+# Im Artikel oben eintragen: angebot: workbook  (oder fazit-prinzip, schreibstart-formel, buch, belanium, schreibbegleitung, lektorat)
+# Texte und Preise sind von der Startseite übernommen. Ändert sich ein Preis oder Link, nur hier anpassen.
+
+workbook:
+  titel: Arbeitsskizze
+  preis: kostenlos
+  text: Das Workbook zur Arbeitsskizze-Methode in 4 Schritten. Der richtige Startpunkt, bevor Du überhaupt zu schreiben anfängst.
+  link: https://einfach-wissenschaftlich-schreiben.subscribepage.io/
+  button: Workbook herunterladen 👉🏼
+
+schreibstart-formel:
+  titel: Schreibstart-Formel
+  preis: 27 €
+  text: Der Onlinekurs von der ersten Idee bis zum fertigen Text. Denken, Strukturieren, Schreiben, in dieser Reihenfolge, Schritt für Schritt.
+  link: /schreibstart-formel.html
+  button: Jetzt starten 👉🏼
+
+buch:
+  titel: Der Weg zur perfekten Hausarbeit
+  preis: 24 €
+  text: Das komplette Schreibkonzept zum Selbstlesen, inklusive der Fehler, aus denen ich selbst gelernt habe.
+  link: https://www.amazon.de/Weg-perfekten-Hausarbeit-wissenschaftlich-Wissenschaftliche/dp/B0D3M8BK57
+  button: Buch ansehen 📘
+
+fazit-prinzip:
+  titel: Fazit-Prinzip
+  preis: 14 €
+  text: Die 7 Bausteine für ein Fazit, das die Forschungsfrage wirklich beantwortet, statt nur zusammenzufassen.
+  link: https://www.checkout-ds24.com/product/674325
+  button: Fazit-Prinzip sichern 👉🏼
+
+belanium:
+  titel: belAnIum
+  preis: 2,97 € / Woche
+  text: Meine KI, trainiert auf meinem Wissen und meinen Lektoraten. Antwortet sofort, wöchentlich kündbar.
+  link: /belanium.html
+  button: Jetzt ausprobieren 👉🏼
+
+schreibbegleitung:
+  titel: Schreibbegleitung
+  preis: 64 € / Stunde
+  text: 1:1-Begleitung durch Deine Arbeit. Abgerechnet wird, was wir tatsächlich gemeinsam machen, kein Paketzwang.
+  link: mailto:einfach.wi.schreiben@gmail.com?subject=Schreibbegleitung
+  button: Anfragen 👉🏼
+
+lektorat:
+  titel: Lektorat
+  preis: 4 Ct / Wort
+  text: Strukturelles Feedback auf einen bestehenden Text. Argumentationsaufbau, Grad der Wissenschaftlichkeit, Formulierungstipps.
+  link: mailto:einfach.wi.schreiben@gmail.com?subject=Lektorat
+  button: Anfragen 👉🏼

@@ -1,0 +1,31 @@
+---
+layout: base
+---
+{% assign monate = "Januar,Februar,März,April,Mai,Juni,Juli,August,September,Oktober,November,Dezember" | split: "," %}
+<div class="crumb">
+  <a href="/blog/">Blog</a>{% if page.kategorie %} › {{ page.kategorie }}{% endif %}
+</div>
+
+<article>
+  <h1>{{ page.title }}</h1>
+  <div class="meta">
+    {% assign m = page.date | date: "%-m" | minus: 1 %}
+    {{ page.date | date: "%-d" }}. {{ monate[m] }} {{ page.date | date: "%Y" }}
+    {% if page.aktualisiert %}
+      {% assign m2 = page.aktualisiert | date: "%-m" | minus: 1 %}
+      · aktualisiert am {{ page.aktualisiert | date: "%-d" }}. {{ monate[m2] }} {{ page.aktualisiert | date: "%Y" }}
+    {% endif %}
+    · von Belana Kulik
+  </div>
+
+  {{ content }}
+
+  {% if page.angebot %}{% include angebot.html produkt=page.angebot %}{% endif %}
+
+  <div class="autorin">
+    <img src="/belana-foto.jpg" alt="Belana Kulik">
+    <p><strong>Belana Kulik</strong><br>{{ site.data.autorin.text }}</p>
+  </div>
+
+  <p class="zurueck"><a href="/blog/">← Alle Artikel</a></p>
+</article>

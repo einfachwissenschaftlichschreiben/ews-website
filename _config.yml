@@ -1,0 +1,56 @@
+# Einstellungen für den Blog (Jekyll auf GitHub Pages)
+# Die bestehenden HTML-Seiten (index.html, agb.html usw.) bleiben davon unberührt.
+
+title: einfach wissenschaftlich schreiben
+description: Struktur, Klarheit und Begleitung für Deine Hausarbeit, Bachelorarbeit oder Masterarbeit.
+url: "https://einfach-wissenschaftlich-schreiben.com"
+lang: de
+locale: de_DE
+logo: "/Logo%20ews.png"
+author:
+  name: Belana Kulik
+
+# Adresse eines Artikels: /blog/<dateiname-ohne-datum>/
+permalink: /blog/:title/
+
+# Artikel mit Datum in der Zukunft werden erst beim nächsten Hochladen
+# nach diesem Datum sichtbar.
+future: false
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Reihenfolge der Kategorien auf der Blog-Übersicht.
+# Kategorien, die hier nicht stehen, erscheinen trotzdem (darunter).
+kategorien:
+  - Regeln im Wording
+  - Wissenschaftlichkeit
+
+# Standardwerte für alle Artikel
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: artikel
+      image: /belana-foto.jpg
+
+# Diese Dateien und Ordner werden nie veröffentlicht
+exclude:
+  - README.md
+  - Blog
+  - Projekte
+  - "Rechtstexte IT-Kanzlei München"
+  - belAnIum
+  - "Bausteine Sales Page und Produktuebersicht TODO.md"
+  - "Sales-Page-Analyse Lisa und Sarah Rohnotizen.md"
+  - "Sales-Page-Metaanalyse Struktur transponiert.md"
+  - "Sales-Page-Transponiert Volltexte mit Reaktionen.md"
+  - "Update-Punkte Fazit-Prinzip und Workbook-Seite.md"
+  - ANLEITUNG-BLOG.md

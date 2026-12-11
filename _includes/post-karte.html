@@ -1,0 +1,5 @@
+<a class="post-card" href="{{ include.post.url }}">
+  <h2>{{ include.post.title }}</h2>
+  <p>{% if include.post.description %}{{ include.post.description }}{% else %}{{ include.post.excerpt | strip_html | truncatewords: 28 }}{% endif %}</p>
+  <span class="mehr">Weiterlesen 👉🏼</span>
+</a>
