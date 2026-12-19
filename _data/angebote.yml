@@ -1,5 +1,5 @@
 # Angebote für die Box am Ende eines Artikels.
-# Im Artikel oben eintragen: angebot: workbook  (oder fazit-prinzip, schreibstart-formel, buch, belanium, schreibbegleitung, lektorat)
+# Im Artikel oben eintragen: angebot: workbook  (oder fazit-prinzip, schreibstart-formel, buch, belanium, schreibbegleitung, lektorat, checkup)
 # Texte und Preise sind von der Startseite übernommen. Ändert sich ein Preis oder Link, nur hier anpassen.
 
 workbook:
@@ -26,9 +26,9 @@ buch:
 fazit-prinzip:
   titel: Fazit-Prinzip
   preis: 14 €
-  text: Die 7 Bausteine für ein Fazit, das die Forschungsfrage wirklich beantwortet, statt nur zusammenzufassen.
+  text: "Ich nehme fünf meiner eigenen Fazits komplett auseinander: von der Hausarbeit, deren Thema ich wirklich langweilig fand, bis zu meiner Masterarbeit mit 1,0. Du siehst Satz für Satz, was jede Formulierung bewirkt und was zur 1,0 noch gefehlt hat. Und ich zeige Dir, wie Du auch aus einer schwachen Arbeit im Fazit noch richtig was rausholen kannst. Am Ende bekommst Du die 7 Bausteine, mit denen Du Dein eigenes Fazit aufbaust."
   link: https://www.checkout-ds24.com/product/674325
-  button: Fazit-Prinzip sichern 👉🏼
+  button: Zu meinen 5 Fazits 👉🏼
 
 belanium:
   titel: belAnIum
@@ -50,3 +50,10 @@ lektorat:
   text: Strukturelles Feedback auf einen bestehenden Text. Argumentationsaufbau, Grad der Wissenschaftlichkeit, Formulierungstipps.
   link: mailto:einfach.wi.schreiben@gmail.com?subject=Lektorat
   button: Anfragen 👉🏼
+
+checkup:
+  titel: Check-Up
+  preis: ab 24 €
+  text: Ich schaue mir Deine bisherige Arbeit an und Du bekommst einen klaren Fahrplan, was als Nächstes zu tun ist. Buchst Du danach ein Lektorat oder eine Schreibbegleitung, rechne ich Dir den Preis an (Bedingungen auf der Seite).
+  link: /check-up.html
+  button: Zum Check-Up 👉🏼
