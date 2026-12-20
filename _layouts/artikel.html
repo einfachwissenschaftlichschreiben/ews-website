@@ -29,3 +29,12 @@ layout: base
 
   <p class="zurueck"><a href="/blog/">← Alle Artikel</a></p>
 </article>
+
+{% comment %} Häufige Fragen für Google und KI-Suchen maschinenlesbar machen (FAQPage) {% endcomment %}
+{% if content contains '>Häufige Fragen</h2>' %}
+{% assign faqteil = content | split: '>Häufige Fragen</h2>' | last %}
+{% assign fragen = faqteil | split: '<h3' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for f in fragen offset:1 %}{% assign teile = f | split: '</h3>' %}{% assign q = teile[0] | split: '>' | last | strip %}{% assign a = teile[1] | split: '</p>' | first | strip_html | normalize_whitespace | strip %}{"@type":"Question","name":{{ q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>
+{% endif %}
