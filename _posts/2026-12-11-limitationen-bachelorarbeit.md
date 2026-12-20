@@ -3,6 +3,7 @@ title: "Limitationen in der Bachelorarbeit: So schreibst Du sie, ohne Dich klein
 description: "Limitationen schwächen Deine Arbeit nicht, sie schützen sie. So formulierst Du die Grenzen Deiner Bachelorarbeit sachlich und souverän, mit Beispielen."
 kategorie: Wissenschaftlichkeit
 angebot: fazit-prinzip
+workbook_text: "Gute Limitationen entstehen nicht erst im Fazit. In meiner Arbeitsskizze hältst Du schon vor dem Schreiben fest, was Deine Arbeit leisten soll und wo ihre Grenzen liegen. So läuft auch Deine Literatursuche nicht in die falsche Richtung. Das Workbook führt Dich in 4 Schritten dahin."
 image: /blog-bilder/limitationen-bachelorarbeit-formulieren.jpg
 ---
 

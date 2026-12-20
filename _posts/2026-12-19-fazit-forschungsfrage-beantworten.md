@@ -3,6 +3,7 @@ title: "Fazit schreiben: So beantwortest Du Deine Forschungsfrage richtig"
 description: "Im Fazit beantwortest Du Deine Forschungsfrage. So gehst Du vor, auch wenn die Antwort „Geht nicht“ lautet. Mit Vorher-Nachher-Beispielen."
 kategorie: Wissenschaftlichkeit
 angebot: fazit-prinzip
+workbook_text: "Dein Fazit kann nur beantworten, was Deine Einleitung fragt. Mit meiner Arbeitsskizze grenzt Du Dein Thema ein und baust Deine Struktur, bevor Du die erste Zeile schreibst. Das Workbook führt Dich in 4 Schritten dahin."
 image: /blog-bilder/fazit-forschungsfrage-beantworten.jpg
 ---
 

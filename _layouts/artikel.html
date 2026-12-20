@@ -18,7 +18,13 @@ layout: base
     · von Belana Kulik
   </div>
 
+  {% comment %} Workbook-Box (kostenlos, Mailingliste) vor der dritten Zwischenüberschrift, außer der Artikel bewirbt selbst das Workbook {% endcomment %}
+  {% assign teile = content | split: '<h2' %}
+  {% if page.angebot != 'workbook' and teile.size > 3 %}
+    {% for t in teile %}{% if forloop.first %}{{ t }}{% else %}{% if forloop.index0 == 3 %}{% include angebot.html produkt='workbook' text=page.workbook_text klasse='lead' %}{% endif %}<h2{{ t }}{% endif %}{% endfor %}
+  {% else %}
   {{ content }}
+  {% endif %}
 
   {% if page.angebot %}{% include angebot.html produkt=page.angebot %}{% endif %}
 

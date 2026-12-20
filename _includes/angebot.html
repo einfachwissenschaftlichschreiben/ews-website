@@ -1,8 +1,8 @@
 {% assign a = site.data.angebote[include.produkt] %}
 {% if a %}
-<aside class="angebot">
+<aside class="angebot{% if include.klasse %} {{ include.klasse }}{% endif %}">
   <div class="titel"><strong>{{ a.titel }}</strong><span class="preis">{{ a.preis }}</span></div>
-  <p>{{ a.text }}</p>
+  <p>{% if include.text %}{{ include.text }}{% else %}{{ a.text }}{% endif %}</p>
   <a class="cta" href="{{ a.link }}">{{ a.button }}</a>
 </aside>
 {% endif %}

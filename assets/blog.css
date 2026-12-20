@@ -89,6 +89,7 @@ article th, article td { border: 1px solid var(--line); padding: 8px 10px; text-
 .angebot strong { color: var(--navy); font-size: 1.05rem; }
 .angebot .preis { font-size: 0.9rem; color: var(--muted); white-space: nowrap; }
 .angebot p { margin: 0 0 12px; font-size: 0.95rem; color: #444; }
+.angebot.lead { background: #FBF4EE; border-top-color: var(--navy); }
 .cta {
   display: inline-block; font-size: 0.9rem; font-weight: 600; color: var(--red);
   text-decoration: none; border-bottom: 1px solid var(--red); padding-bottom: 1px;
