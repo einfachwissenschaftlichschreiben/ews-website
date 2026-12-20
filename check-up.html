@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Check-Up für Deine Arbeit | einfach wissenschaftlich schreiben</title>
+<meta name="description" content="Der Check-Up zeigt Dir auf einen Blick, wo Deine Hausarbeit, Bachelorarbeit oder Masterarbeit steht und was als Nächstes zu tun ist.">
+<style>
+  :root { --navy: #0C1248; --red: #CE3232; --bg: #ffffff; --text: #1c1c1c; --muted: #6b6b6b; --line: #e6e6e6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
+  header { text-align: center; margin-bottom: 36px; }
+  header img { height: 40px; margin-bottom: 22px; }
+  h1 { font-size: 1.7rem; color: var(--navy); margin: 0 0 14px; line-height: 1.3; }
+  .sub { color: var(--muted); font-size: 1.05rem; margin: 0; }
+  h2 { font-size: 1.2rem; color: var(--navy); margin: 44px 0 14px; }
+  .box { margin: 24px 0; padding: 20px 22px; background: #faf9f7; border-left: 3px solid var(--navy); font-size: 0.97rem; }
+  .box.rot { border-left-color: var(--red); }
+  ul.liste { padding-left: 20px; }
+  ul.liste li { margin-bottom: 8px; }
+  ol.schritte { padding: 0; list-style: none; counter-reset: s; }
+  ol.schritte li { counter-increment: s; padding: 14px 0 14px 46px; position: relative; border-bottom: 1px solid var(--line); }
+  ol.schritte li::before { content: counter(s); position: absolute; left: 0; top: 12px; width: 30px; height: 30px; border-radius: 50%; background: var(--navy); color: #fff; text-align: center; line-height: 30px; font-weight: 600; }
+  .preise { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0; }
+  .preis { border: 1px solid var(--line); border-radius: 8px; padding: 22px 18px; text-align: center; }
+  .preis .betrag { font-size: 2rem; font-weight: 700; color: var(--navy); }
+  .preis .umfang { color: var(--muted); font-size: 0.92rem; margin-bottom: 16px; }
+  .button { display: inline-block; background: var(--red); color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 6px; }
+  .klein { font-size: 0.88rem; color: var(--muted); }
+  details { border-bottom: 1px solid var(--line); padding: 12px 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+  footer { text-align: center; margin-top: 52px; font-size: 0.85rem; color: var(--muted); }
+  footer a { color: var(--muted); margin: 0 8px; }
+  @media (max-width: 560px) { .preise { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="Logo ews.png" alt="einfach wissenschaftlich schreiben">
+    <h1>Der Check-Up: Dein Fahrplan für die Arbeit, die schon auf Deinem Rechner liegt.</h1>
+    <p class="sub">Du schreibst seit Wochen und weißt nicht mehr, ob Du auf dem richtigen Weg bist? Ich sehe mir Deine Arbeit an und sage Dir, wo sie steht und was als Nächstes dran ist.</p>
+  </header>
+
+  <h2>Was der Check-Up ist</h2>
+  <p>Der Check-Up ist ein Blick auf die Makroebene Deiner Hausarbeit, Bachelorarbeit oder Masterarbeit: Aufbau, roter Faden, Umfang pro Kapitel und die Fragen, die Dich gerade aufhalten. Du bekommst einen klaren Fahrplan, mit dem Du sofort weiterarbeiten kannst.</p>
+
+  <div class="box rot">
+    <b>Was er nicht ist:</b> kein Lektorat. Ich lese Deine Arbeit nicht Satz für Satz im Detail, sondern schaue auf das große Ganze: Passt der Aufbau, ist der rote Faden erkennbar, stimmen die Proportionen zwischen den Kapiteln?
+  </div>
+
+  <h2>Was Du bekommst</h2>
+  <ul class="liste">
+    <li><b>Gesamteinschätzung:</b> Wo steht Deine Arbeit gerade?</li>
+    <li><b>Stärken:</b> Was schon gut funktioniert und bleiben soll.</li>
+    <li><b>Wortzahl pro Kapitel:</b> Wo Du zu viel schreibst und wo noch etwas fehlt.</li>
+    <li><b>Die 5 wichtigsten Baustellen:</b> sortiert nach dem, was Dich am meisten weiterbringt.</li>
+    <li><b>Kürzungsplan:</b> Falls Du über dem Umfang liegst, was raus kann.</li>
+    <li><b>Antworten auf Deine Fragen:</b> Die Fragen, die Du mir beim Hochladen stellst.</li>
+    <li><b>Dein Fahrplan:</b> die nächsten Schritte in einer sinnvollen Reihenfolge.</li>
+  </ul>
+  <p>Den Check-Up kannst Du in 15 Minuten lesen und sofort umsetzen.</p>
+
+  <div class="box">
+    <b>Wichtig:</b> Dein Uni-Leitfaden und die Bewertungskriterien Deiner Betreuung gehen immer vor. Mein Check-Up ist eine Einschätzung auf Basis meiner Erfahrung. Je mehr ich über Deine Vorgaben weiß, desto genauer wird er. Lad Deinen Leitfaden deshalb am besten mit hoch.
+  </div>
+
+  <h2>So läuft es ab</h2>
+  <ol class="schritte">
+    <li><b>Check-Up buchen:</b> Wähl die Stufe, die zur Länge Deiner Arbeit passt.</li>
+    <li><b>Hochladen:</b> Du lädst Deine Arbeit als Word-Datei hoch und beantwortest ein paar kurze Fragen zu Fach, Stand und Abgabe. Lass Deine Notizen, offenen Fragen und Gedankengänge unbedingt im Text stehen. Sie helfen mir sehr, Deinen Check-Up genau auf Dich auszurichten. Deine Arbeit muss nicht schick sein, am besten aber vollständig mit allem, was Du bisher hast.</li>
+    <li><b>Check-Up bekommen:</b> Innerhalb von 7 Tagen nach Eingang bekommst Du Deinen Check-Up per Mail, fällt der Tag auf ein Wochenende oder einen Feiertag, am nächsten Werktag. Ich nehme höchstens 5 Check-Ups pro Woche an, damit jede Arbeit die Zeit bekommt, die sie braucht. Ist eine Woche voll, dauert es eine Woche länger. Bis wann Du Deinen Check-Up bekommst, siehst Du schon vor der Buchung hier beim Preis.</li>
+  </ol>
+
+  <h2>Preis</h2>
+  <div class="box" id="liefertermin">
+    <b>Dein Liefertermin:</b> innerhalb von 7 Tagen nach dem Hochladen, immer an einem Werktag. Ist eine Woche voll, dauert es eine Woche länger.
+  </div>
+  <p>Der Preis richtet sich nach dem Fließtext Deiner Arbeit, also ohne Deckblatt, Verzeichnisse, Literaturverzeichnis, Anhang, Fußnoten und Tabellen.</p>
+  <div class="preise">
+    <div class="preis">
+      <div class="betrag">24 €</div>
+      <div class="umfang">bis 15.000 Wörter</div>
+      <a class="button" href="https://check-up-production.up.railway.app/checkout/15k">Check-Up buchen</a>
+    </div>
+    <div class="preis">
+      <div class="betrag">34 €</div>
+      <div class="umfang">15.001 bis 30.000 Wörter</div>
+      <a class="button" href="https://check-up-production.up.railway.app/checkout/30k">Check-Up buchen</a>
+    </div>
+  </div>
+  <p class="klein">Deine Arbeit ist länger als 30.000 Wörter? Schreib mir an <a href="mailto:einfach.wi.schreiben@gmail.com">einfach.wi.schreiben@gmail.com</a>. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
+
+  <div class="box">
+    <b>Dein Widerrufsrecht:</b> Du kannst den Kauf innerhalb von 14 Tagen widerrufen. Ich fange aber schon vor Ablauf dieser Frist mit Deinem Check-Up an, sobald Du Deine Arbeit hochgeladen und dem zugestimmt hast. Widerrufst Du, nachdem ich angefangen habe, zahlst Du anteilig für die Arbeit, die bis dahin erledigt ist. Mit der Lieferung des Check-Ups erlischt Dein Widerrufsrecht. Alle Einzelheiten stehen in der <a href="check-up-bedingungen.html#widerrufsbelehrung">Widerrufsbelehrung</a> und in den <a href="check-up-bedingungen.html">Bedingungen</a>. Widerrufen kannst Du jederzeit über das <a href="widerruf.html">Widerrufsformular</a>.
+  </div>
+
+  <div class="box">
+    <b>Der Check-Up wird voll angerechnet.</b> Buchst Du innerhalb von 8 Wochen nach Deinem Check-Up ein Lektorat oder eine Schreibbegleitung ab 100 €, ziehe ich Dir den kompletten Check-Up-Preis ab.
+  </div>
+
+  <h2>Wie ich KI einsetze</h2>
+  <p>Für den Check-Up nutze ich die KI Claude von Anthropic, die ich mit meinem eigenen Wissen aus vielen Lektoraten und Schreibbegleitungen ausgestattet habe. Die KI erstellt einen ersten Entwurf. Ich prüfe ihn, ergänze ihn und gebe ihn erst dann an Dich weiter. Kein Check-Up geht ohne meine Freigabe raus.</p>
+  <p>Deine Arbeit wird nur für Deinen Check-Up verwendet und 8 Wochen nach dem Versand gelöscht. Vor dem Hochladen stimmst Du ausdrücklich zu, dass Deine Arbeit dafür mit KI verarbeitet wird.</p>
+
+  <h2>Häufige Fragen</h2>
+  <details>
+    <summary>Wie weit muss meine Arbeit sein?</summary>
+    <p>Es reicht, wenn ein Teil steht, zum Beispiel Einleitung und Theorieteil. Je mehr vorliegt, desto genauer wird der Fahrplan. Schreib beim Hochladen einfach dazu, was noch fehlt.</p>
+  </details>
+  <details>
+    <summary>In welchem Format lade ich hoch?</summary>
+    <p>Als Word-Datei (.docx), maximal 20 MB. So sehe ich auch Deine Notizen und Kommentare im Dokument.</p>
+  </details>
+  <details>
+    <summary>Muss meine Arbeit schon ordentlich aussehen?</summary>
+    <p>Nein. Lad sie so hoch, wie sie gerade ist, mit allen Notizen, offenen Fragen und Gedankengängen im Text. Gerade die helfen mir, zu verstehen, wo Du hinwillst. Wichtiger als schick ist vollständig: Schick mir alles, was Du bisher hast.</p>
+  </details>
+  <details>
+    <summary>Was ist mit meinen Interviews?</summary>
+    <p>Bitte anonymisiere die Namen Deiner Interviewpartnerinnen und Interviewpartner, bevor Du hochlädst.</p>
+  </details>
+  <details>
+    <summary>Und wenn mein Leitfaden etwas anderes sagt?</summary>
+    <p>Dein Uni-Leitfaden steht immer an erster Stelle! Lad ihn gern mit hoch, dann richte ich mich danach.</p>
+  </details>
+  <details>
+    <summary>Wie funktioniert die Anrechnung?</summary>
+    <p>Mit Deinem Check-Up bekommst Du einen Code. Buchst Du innerhalb von 8 Wochen ein Lektorat oder eine Schreibbegleitung mit einem Gesamtbetrag ab 100 €, wird der volle Check-Up-Preis abgezogen.</p>
+  </details>
+
+  <footer>
+    <a href="index.html">Zur Übersicht</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="check-up-datenschutz.html">Datenschutz</a>
+    <a href="check-up-bedingungen.html">Bedingungen</a>
+  </footer>
+
+</div>
+<script>
+  // Backend-Adresse eintragen (dieselbe wie in den Kauf-Links)
+  const BACKEND = 'https://check-up-production.up.railway.app';
+  fetch(BACKEND + '/api/liefertermin')
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .then((d) => {
+      document.getElementById('liefertermin').innerHTML =
+        '<b>Dein Liefertermin:</b> Buchst Du heute und lädst Deine Arbeit direkt hoch, bekommst Du Deinen Check-Up bis spätestens <b>' + d.termin + '</b>.' +
+        (d.verschoben ? ' Diese Woche ist schon voll, deshalb dauert es eine Woche länger als sonst.' : '');
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
